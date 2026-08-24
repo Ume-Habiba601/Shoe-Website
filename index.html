@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SOLEVA — Premium footwear for those who move differently." />
+<link rel="stylesheet" href="./style.css">
+  <title>SOLEVA — Premium Footwear</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#0A0A0A',
+            charcoal: '#171717',
+            offwhite: '#F7F7F5',
+            lime: '#C8FF00',
+            muted: '#737373'
+          },
+          fontFamily: {
+            sans: ['Manrope', 'sans-serif']
+          },
+          boxShadow: {
+            premium: '0 20px 60px rgba(0,0,0,.10)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-offwhite text-ink font-sans">
+
+  <!-- =========================
+       NAVBAR
+  ========================== -->
+  <header id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-500">
+    <div class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
+      <nav class="h-20 flex items-center justify-between">
+
+        <a href="#home" class="logo text-2xl sm:text-3xl font-extrabold tracking-[-0.08em]">
+          SOLEVA<span class="text-lime">.</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <div class="hidden lg:flex items-center gap-8">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#shop" class="nav-link">Men</a>
+          <a href="#shop" class="nav-link">Women</a>
+          <a href="#shop" class="nav-link">Sneakers</a>
+          <a href="#new-arrivals" class="nav-link">New Arrivals</a>
+          <a href="#sale" class="nav-link text-red-500">Sale</a>
+        </div>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-2 sm:gap-3">
+
+          <button id="searchBtn"
+                  aria-label="Search"
+                  class="icon-btn">
+            <i data-lucide="search"></i>
+          </button>
+
+          <button id="wishlistBtn"
+                  aria-label="Wishlist"
+                  class="icon-btn relative">
+            <i data-lucide="heart"></i>
+            <span id="wishlistCount" class="counter">0</span>
+          </button>
+
+          <button id="cartBtn"
+                  aria-label="Shopping cart"
+                  class="icon-btn relative">
+            <i data-lucide="shopping-bag"></i>
+            <span id="cartCount" class="counter">0</span>
+          </button>
+
+          <!-- Mobile Menu -->
+          <button id="menuBtn"
+                  aria-label="Open menu"
+                  class="icon-btn lg:hidden">
+            <i data-lucide="menu"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- =========================
+       MOBILE MENU
+  ========================== -->
+  <div id="mobileMenu" class="mobile-menu">
+    <div class="mobile-menu-inner">
+      <button id="closeMenu"
+              class="absolute top-6 right-6 icon-btn"
+              aria-label="Close menu">
+        <i data-lucide="x"></i>
+      </button>
+
+      <div class="flex flex-col gap-7 text-3xl font-bold">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#shop" class="mobile-link">Men</a>
+        <a href="#shop" class="mobile-link">Women</a>
+        <a href="#shop" class="mobile-link">Sneakers</a>
+        <a href="#new-arrivals" class="mobile-link">New Arrivals</a>
+        <a href="#sale" class="mobile-link text-red-500">Sale</a>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- =========================
+       HERO
+  ========================== -->
+  <main>
+
+    <section id="home" class="hero min-h-screen relative overflow-hidden bg-ink text-white">
+
+      <div class="hero-glow"></div>
+      <div class="hero-grid"></div>
+
+      <div class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 pt-32 lg:pt-40 pb-16 min-h-screen flex items-center">
+
+        <div class="grid lg:grid-cols-2 gap-10 lg:gap-4 items-center w-full">
+
+          <!-- Hero Content -->
+          <div class="relative z-10">
+
+            <div class="hero-badge reveal">
+              <span class="pulse-dot"></span>
+              NEW SEASON 2026
+            </div>
+
+            <h1 class="hero-title reveal delay-100">
+              STEP INTO<br>
+              <span>YOUR STYLE<span class="text-lime">.</span></span>
+            </h1>
+
+            <p class="max-w-lg text-white/60 text-base sm:text-lg leading-relaxed mt-7 reveal delay-200">
+              Premium footwear designed for those who move differently.
+              Engineered for comfort. Designed for attention.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-3 mt-9 reveal delay-300">
+              <a href="#shop" class="primary-btn">
+                SHOP COLLECTION
+                <i data-lucide="arrow-up-right"></i>
+              </a>
+
+              <a href="#new-arrivals" class="secondary-btn">
+                EXPLORE NEW
+              </a>
+            </div>
+
+            <div class="flex items-center gap-8 mt-12 reveal delay-400">
+              <div>
+                <strong class="text-2xl font-bold">50K+</strong>
+                <p class="text-xs text-white/40 mt-1">Happy Customers</p>
+              </div>
+
+              <div class="w-px h-10 bg-white/10"></div>
+
+              <div>
+                <strong class="text-2xl font-bold">4.9/5</strong>
+                <p class="text-xs text-white/40 mt-1">Average Rating</p>
+              </div>
+
+              <div class="w-px h-10 bg-white/10 hidden sm:block"></div>
+
+              <div class="hidden sm:block">
+                <strong class="text-2xl font-bold">30 Days</strong>
+                <p class="text-xs text-white/40 mt-1">Easy Returns</p>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- Hero Product -->
+          <div class="relative flex justify-center items-center reveal delay-200">
+
+            <div class="hero-circle"></div>
+
+            <div class="absolute top-5 right-5 sm:right-16 lg:right-5 xl:right-16 rotate-12 bg-lime text-black px-5 py-3 rounded-full text-xs font-extrabold z-20">
+              MOVE DIFFERENT
+            </div>
+
+            <img
+              src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=90"
+              alt="Premium red sneaker"
+              class="hero-shoe relative z-10 w-[90%] max-w-[650px] object-cover"
+            >
+
+            <div class="absolute bottom-2 left-4 sm:left-12 lg:left-4 xl:left-12 z-20 glass-card px-5 py-4 rounded-2xl">
+              <p class="text-[10px] uppercase tracking-[.2em] text-white/50">Featured Drop</p>
+              <p class="font-bold mt-1">Aero Max 01</p>
+              <p class="text-lime text-sm mt-1">$189.00</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="absolute bottom-7 left-1/2 -translate-x-1/2 text-white/40 text-xs tracking-[.3em] uppercase">
+        Scroll to explore
+      </div>
+    </section>
+
+
+    <!-- =========================
+         CATEGORIES
+    ========================== -->
+    <section class="py-24 lg:py-32 px-5 sm:px-8 lg:px-12">
+
+      <div class="max-w-[1440px] mx-auto">
+
+        <div class="flex flex-col md:flex-row justify-between md:items-end gap-5 mb-12">
+          <div>
+            <p class="section-label">EXPLORE COLLECTION</p>
+            <h2 class="section-title">Find Your <span>Pair.</span></h2>
+          </div>
+
+          <p class="max-w-md text-muted text-sm leading-7">
+            From everyday essentials to statement sneakers,
+            discover footwear built around your lifestyle.
+          </p>
+        </div>
+
+
+        <div class="category-grid">
+
+          <a href="#shop" data-category-link="Men" class="category-card category-large">
+            <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1000&q=85" alt="Men sneakers">
+            <div class="category-overlay"></div>
+            <div class="category-content">
+              <span>01</span>
+              <h3>MEN</h3>
+              <p>Explore Collection <i data-lucide="arrow-up-right"></i></p>
+            </div>
+          </a>
+
+          <a href="#shop" data-category-link="Women" class="category-card">
+            <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=800&q=85" alt="Women shoes">
+            <div class="category-overlay"></div>
+            <div class="category-content">
+              <span>02</span>
+              <h3>WOMEN</h3>
+              <p>Explore Collection <i data-lucide="arrow-up-right"></i></p>
+            </div>
+          </a>
+
+          <a href="#shop" data-category-link="Sneakers" class="category-card">
+            <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=800&q=85" alt="Sneakers">
+            <div class="category-overlay"></div>
+            <div class="category-content">
+              <span>03</span>
+              <h3>SNEAKERS</h3>
+              <p>Explore Collection <i data-lucide="arrow-up-right"></i></p>
+            </div>
+          </a>
+
+          <a href="#shop" data-category-link="Running" class="category-card">
+            <img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=800&q=85" alt="Running shoes">
+            <div class="category-overlay"></div>
+            <div class="category-content">
+              <span>04</span>
+              <h3>SPORTS</h3>
+              <p>Explore Collection <i data-lucide="arrow-up-right"></i></p>
+            </div>
+          </a>
+
+          <a href="#shop" data-category-link="Casual" class="category-card">
+            <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=800&q=85" alt="Casual shoes">
+            <div class="category-overlay"></div>
+            <div class="category-content">
+              <span>05</span>
+              <h3>CASUAL</h3>
+              <p>Explore Collection <i data-lucide="arrow-up-right"></i></p>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+
+    
+    <section id="shop" class="py-24 lg:py-32 bg-white px-5 sm:px-8 lg:px-12">
+
+      <div class="max-w-[1440px] mx-auto">
+
+        <div class="flex flex-col lg:flex-row justify-between lg:items-end gap-8 mb-10">
+
+          <div>
+            <p class="section-label">CURATED FOR YOU</p>
+            <h2 class="section-title">Trending <span>Now.</span></h2>
+          </div>
+
+          <div class="flex flex-wrap gap-2" id="categoryFilters">
+            <button class="filter-btn active" data-filter="All">All</button>
+            <button class="filter-btn" data-filter="Sneakers">Sneakers</button>
+            <button class="filter-btn" data-filter="Running">Running</button>
+            <button class="filter-btn" data-filter="Casual">Casual</button>
+            <button class="filter-btn" data-filter="Lifestyle">Lifestyle</button>
+          </div>
+
+        </div>
+
+
+        
+        <div class="flex flex-col sm:flex-row gap-4 justify-between border-y border-black/10 py-5 mb-8">
+
+          <p id="productResultCount" class="text-sm text-muted"></p>
+
+          <div class="flex items-center gap-3">
+            <label for="sortProducts" class="text-xs uppercase tracking-wider text-muted">
+              Sort:
+            </label>
+
+            <select id="sortProducts" class="sort-select">
+              <option value="featured">Featured</option>
+              <option value="low">Price: Low to High</option>
+              <option value="high">Price: High to Low</option>
+              <option value="rating">Highest Rated</option>
+              <option value="newest">Newest</option>
+            </select>
+          </div>
+
+        </div>
+
+
+        
+        <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-5 gap-y-10"></div>
+
+        <div id="emptyProducts" class="hidden text-center py-20">
+          <div class="w-16 h-16 bg-black/5 rounded-full flex items-center justify-center mx-auto mb-5">
+            <i data-lucide="search-x"></i>
+          </div>
+          <h3 class="text-xl font-bold">No products found</h3>
+          <p class="text-muted text-sm mt-2">Try another category or search term.</p>
+        </div>
+
+      </div>
+    </section>
+
+
+    
+    <section id="new-arrivals" class="py-24 lg:py-32 bg-ink text-white px-5 sm:px-8 lg:px-12 overflow-hidden">
+
+      <div class="max-w-[1440px] mx-auto">
+
+        <div class="flex flex-col md:flex-row justify-between md:items-end gap-6 mb-12">
+          <div>
+            <p class="section-label light">JUST DROPPED</p>
+            <h2 class="section-title light">Fresh From <span>The Drop.</span></h2>
+          </div>
+
+          <button id="newArrivalsBtn" class="outline-light-btn">
+            VIEW ALL
+            <i data-lucide="arrow-right"></i>
+          </button>
+        </div>
+
+        <div id="newArrivalsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+
+      </div>
+    </section>
+
+
+    
+    <section id="sale" class="px-5 sm:px-8 lg:px-12 py-24">
+
+      <div class="max-w-[1440px] mx-auto sale-banner overflow-hidden">
+
+        <div class="relative z-10 max-w-xl">
+
+          <div class="inline-flex items-center gap-2 px-3 py-2 bg-white/10 rounded-full text-xs font-bold tracking-wider">
+            <span class="w-2 h-2 bg-lime rounded-full"></span>
+            LIMITED TIME OFFER
+          </div>
+
+          <h2 class="text-4xl sm:text-5xl lg:text-7xl font-extrabold tracking-[-.06em] leading-[.95] mt-7">
+            THE NEXT STEP<br>
+            IS <span class="text-lime">YOURS.</span>
+          </h2>
+
+          <p class="text-white/60 mt-6 max-w-md">
+            Get up to 50% OFF selected styles.
+            Your next favorite pair is waiting.
+          </p>
+
+          <a href="#shop" class="primary-btn mt-8 inline-flex">
+            SHOP THE SALE
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+
+        </div>
+
+
+        <div class="countdown-wrapper">
+
+          <p class="text-xs uppercase tracking-[.25em] text-white/40 mb-4">
+            OFFER ENDS IN
+          </p>
+
+          <div id="countdown" class="grid grid-cols-4 gap-2 sm:gap-4">
+
+            <div class="count-box">
+              <strong id="days">00</strong>
+              <span>DAYS</span>
+            </div>
+
+            <div class="count-box">
+              <strong id="hours">00</strong>
+              <span>HOURS</span>
+            </div>
+
+            <div class="count-box">
+              <strong id="minutes">00</strong>
+              <span>MIN</span>
+            </div>
+
+            <div class="count-box">
+              <strong id="seconds">00</strong>
+              <span>SEC</span>
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="sale-decoration"></div>
+
+      </div>
+    </section>
+
+
+    
+    <section class="py-24 lg:py-32 px-5 sm:px-8 lg:px-12">
+
+      <div class="max-w-[1440px] mx-auto">
+
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <p class="section-label justify-center">THE SOLEVA STANDARD</p>
+          <h2 class="section-title">Made To <span>Move.</span></h2>
+          <p class="text-muted text-sm leading-7 mt-5">
+            Everything we create is designed around movement,
+            comfort and effortless style.
+          </p>
+        </div>
+
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
+
+          <div class="benefit-card">
+            <i data-lucide="truck"></i>
+            <h3>Free Shipping</h3>
+            <p>Fast worldwide delivery on every order.</p>
+          </div>
+
+          <div class="benefit-card">
+            <i data-lucide="shield-check"></i>
+            <h3>Secure Payment</h3>
+            <p>Your payment information stays protected.</p>
+          </div>
+
+          <div class="benefit-card">
+            <i data-lucide="rotate-ccw"></i>
+            <h3>Easy Returns</h3>
+            <p>Simple 30-day returns, no stress.</p>
+          </div>
+
+          <div class="benefit-card">
+            <i data-lucide="gem"></i>
+            <h3>Premium Quality</h3>
+            <p>Materials chosen for comfort and durability.</p>
+          </div>
+
+          <div class="benefit-card">
+            <i data-lucide="headphones"></i>
+            <h3>24/7 Support</h3>
+            <p>Our team is always ready to help.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    
+    <section class="px-5 sm:px-8 lg:px-12 py-20 lg:py-28">
+
+      <div class="max-w-[1440px] mx-auto grid lg:grid-cols-[1.15fr_.85fr] bg-charcoal text-white rounded-[2rem] overflow-hidden">
+
+        <div class="min-h-[450px] lg:min-h-[650px] relative overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1520256862855-398228c41684?auto=format&fit=crop&w=1200&q=85"
+            alt="SOLEVA lifestyle"
+            class="absolute inset-0 w-full h-full object-cover story-image"
+          >
+
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+
+          <div class="absolute bottom-8 left-8">
+            <p class="text-xs uppercase tracking-[.25em] text-white/50">
+              SOLEVA / EST. 2026
+            </p>
+          </div>
+        </div>
+
+        <div class="p-8 sm:p-12 lg:p-20 flex flex-col justify-center">
+
+          <p class="section-label light">OUR STORY</p>
+
+          <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-[-.06em] leading-[.95] mt-5">
+            BUILT FOR<br>
+            THE WAY<br>
+            <span class="text-lime">YOU MOVE.</span>
+          </h2>
+
+          <p class="text-white/50 leading-8 text-sm mt-8 max-w-lg">
+            SOLEVA was created around one simple idea:
+            your footwear should never hold you back.
+            We combine contemporary design with everyday comfort
+            to create pieces that move with you.
+          </p>
+
+          <button class="outline-light-btn mt-9 self-start">
+            DISCOVER OUR STORY
+            <i data-lucide="arrow-up-right"></i>
+          </button>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =========================
+         TESTIMONIALS
+    ========================== -->
+    <section class="py-24 lg:py-32 bg-white px-5 sm:px-8 lg:px-12">
+
+      <div class="max-w-[1000px] mx-auto">
+
+        <div class="text-center mb-12">
+          <p class="section-label justify-center">REAL PEOPLE. REAL MOVEMENT.</p>
+          <h2 class="section-title">Loved By <span>Thousands.</span></h2>
+        </div>
+
+
+        <div class="testimonial-container relative">
+
+          <button id="prevReview" class="slider-btn left-0">
+            <i data-lucide="arrow-left"></i>
+          </button>
+
+          <div id="testimonialTrack"></div>
+
+          <button id="nextReview" class="slider-btn right-0">
+            <i data-lucide="arrow-right"></i>
+          </button>
+
+        </div>
+
+        <div id="testimonialDots" class="flex justify-center gap-2 mt-8"></div>
+
+      </div>
+    </section>
+
+
+    <!-- =========================
+         NEWSLETTER
+    ========================== -->
+    <section class="px-5 sm:px-8 lg:px-12 py-20">
+
+      <div class="max-w-[1440px] mx-auto bg-lime rounded-[2rem] p-8 sm:p-12 lg:p-16 flex flex-col lg:flex-row gap-10 justify-between lg:items-center">
+
+        <div>
+          <p class="text-xs uppercase tracking-[.25em] font-bold opacity-60">
+            JOIN THE MOVEMENT
+          </p>
+
+          <h2 class="text-4xl sm:text-5xl font-extrabold tracking-[-.06em] mt-4">
+            GET 10% OFF<br>
+            YOUR FIRST ORDER.
+          </h2>
+        </div>
+
+
+        <form id="newsletterForm" class="w-full lg:max-w-xl">
+
+          <div class="flex flex-col sm:flex-row gap-2">
+
+            <input
+              id="emailInput"
+              type="email"
+              placeholder="Enter your email address"
+              class="newsletter-input"
+              required
+            >
+
+            <button type="submit" class="newsletter-btn">
+              SUBSCRIBE
+              <i data-lucide="arrow-up-right"></i>
+            </button>
+
+          </div>
+
+          <p class="text-xs opacity-50 mt-3">
+            By subscribing, you agree to receive SOLEVA updates.
+          </p>
+
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+  <footer class="bg-ink text-white pt-20 pb-8 px-5 sm:px-8 lg:px-12">
+
+    <div class="max-w-[1440px] mx-auto">
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr] gap-12 pb-16">
+
+        <div>
+          <a href="#home" class="text-3xl font-extrabold tracking-[-.08em]">
+            SOLEVA<span class="text-lime">.</span>
+          </a>
+
+          <p class="text-white/40 text-sm leading-7 max-w-sm mt-6">
+            Premium footwear designed for those who move differently.
+            Discover your next favorite pair.
+          </p>
+
+          <div class="flex gap-2 mt-7">
+            <a href="#" class="social-btn" aria-label="Instagram">
+              <i data-lucide="instagram"></i>
+            </a>
+            <a href="#" class="social-btn" aria-label="Facebook">
+              <i data-lucide="facebook"></i>
+            </a>
+            <a href="#" class="social-btn" aria-label="Twitter">
+              <i data-lucide="twitter"></i>
+            </a>
+          </div>
+        </div>
+
+
+        <div>
+          <h3 class="footer-title">SHOP</h3>
+          <div class="footer-links">
+            <a href="#shop">Men</a>
+            <a href="#shop">Women</a>
+            <a href="#shop">Sneakers</a>
+            <a href="#new-arrivals">New Arrivals</a>
+            <a href="#sale">Sale</a>
+          </div>
+        </div>
+
+
+        <div>
+          <h3 class="footer-title">HELP</h3>
+          <div class="footer-links">
+            <a href="#">Contact</a>
+            <a href="#">Shipping</a>
+            <a href="#">Returns</a>
+            <a href="#">FAQ</a>
+            <a href="#">Size Guide</a>
+          </div>
+        </div>
+
+
+        <div>
+          <h3 class="footer-title">CONTACT</h3>
+          <div class="footer-links">
+            <a href="mailto:hello@soleva.com">hello@soleva.com</a>
+            <a href="tel:+10000000000">+1 000 000 0000</a>
+            <span>New York, USA</span>
+          </div>
+        </div>
+
+      </div>
+
+
+      <div class="border-t border-white/10 pt-7 flex flex-col sm:flex-row justify-between gap-4 text-xs text-white/30">
+        <p>© 2026 SOLEVA. All rights reserved.</p>
+
+        <div class="flex gap-5">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- =========================
+       SEARCH OVERLAY
+  ========================== -->
+  <div id="searchOverlay" class="overlay">
+
+    <div class="search-panel">
+
+      <div class="flex items-center justify-between mb-8">
+        <div>
+          <p class="section-label">FIND YOUR PAIR</p>
+          <h2 class="text-3xl font-extrabold tracking-tight mt-2">Search SOLEVA</h2>
+        </div>
+
+        <button id="closeSearch" class="icon-btn">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+
+      <div class="relative">
+        <i data-lucide="search" class="absolute left-5 top-1/2 -translate-y-1/2 text-muted"></i>
+
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Search sneakers, running shoes..."
+          class="search-input"
+          autocomplete="off"
+        >
+      </div>
+
+      <div id="searchResults" class="mt-8 max-h-[55vh] overflow-y-auto"></div>
+
+    </div>
+  </div>
+
+
+  <!-- =========================
+       CART DRAWER
+  ========================== -->
+  <div id="cartOverlay" class="drawer-overlay"></div>
+
+  <aside id="cartDrawer" class="cart-drawer">
+
+    <div class="p-6 border-b border-black/10 flex justify-between items-center">
+
+      <div>
+        <p class="section-label">YOUR SELECTION</p>
+        <h2 class="text-2xl font-extrabold mt-1">Shopping Bag</h2>
+      </div>
+
+      <button id="closeCart" class="icon-btn">
+        <i data-lucide="x"></i>
+      </button>
+
+    </div>
+
+
+    <div id="cartItems" class="flex-1 overflow-y-auto p-6"></div>
+
+
+    <div id="cartSummary" class="border-t border-black/10 p-6"></div>
+
+  </aside>
+
+
+  <!-- =========================
+       QUICK VIEW MODAL
+  ========================== -->
+  <div id="quickViewModal" class="modal-overlay">
+
+    <div id="quickViewContent" class="quick-modal"></div>
+
+  </div>
+
+
+  <!-- =========================
+       TOAST
+  ========================== -->
+  <div id="toast" class="toast">
+
+    <div id="toastIcon" class="toast-icon">
+      <i data-lucide="check"></i>
+    </div>
+
+    <div>
+      <strong id="toastTitle">Success</strong>
+      <p id="toastMessage">Added to cart</p>
+    </div>
+
+  </div>
+
+
+  <!-- JavaScript -->
+  <script src="./App.js"></script>
+
+</body>
+</html>
